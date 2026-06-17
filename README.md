@@ -75,7 +75,7 @@ a	x
 
 ### NAND Gate
 
-Produces a 0 only when all inputs are 1. Otherwise, the output is 1.
+Produces a 0 only when all inputs are 1. Otherwise, the output is 1.It is also called as the "Universal Gate".
 
 <img width="250" height="70" alt="NAND" src="https://github.com/user-attachments/assets/9db0d047-4d78-46ac-900c-798ac96aebbf" />
 
@@ -95,7 +95,7 @@ a	b	x
 
 ### NOR Gate
 
-Produces a 1 only when all inputs are 0. Otherwise, the output is 0.
+Produces a 1 only when all inputs are 0. Otherwise, the output is 0.It is also called as the "Universal Gate".
 
 <img width="180" height="70" alt="NOR" src="https://github.com/user-attachments/assets/c5d7876f-6529-4e8f-8e5b-74f739a97a4e" />
 
@@ -115,7 +115,7 @@ a	b	x
 
 ### XOR Gate
 
-The output is 1 only if the inputs are different (e.g., one is 0 and the other is 1).
+The output is 1 only if the inputs are different (e.g., one is 0 and the other is 1).The full form of XOR Gate is "Exclusive - OR Gate"
 
 <img width="230" height="70" alt="XOR" src="https://github.com/user-attachments/assets/33fdd044-c647-49c2-8a44-c8b6fe026608" />
 
